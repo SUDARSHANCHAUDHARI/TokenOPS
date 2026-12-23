@@ -1,6 +1,6 @@
 {
   "name": "tokenops",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "private": true,
   "description": "AI cost optimization and workflow engine for developers",
   "scripts": {
@@ -20,5 +20,10 @@
     "pnpm": ">=9.0.0"
   },
   "packageManager": "pnpm@9.15.0",
-  "license": "MIT"
+  "license": "MIT",
+  "pnpm": {
+    "overrides": {
+      "next>postcss": "8.5.35"
+    }
+  }
 }
