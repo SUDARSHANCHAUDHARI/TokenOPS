@@ -29,7 +29,7 @@ Web / Node.js (TypeScript monorepo)
 - OpenAI SDK for LLM calls
 
 ## Current Version
-1.0.0
+1.0.3
 
 ## Key Features
 - Compress code context via LeanCTX before sending to LLM
